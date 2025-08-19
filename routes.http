@@ -1,0 +1,27 @@
+POST http://localhost:3333/videos
+Content-Type: application/json
+
+{
+  "title": "Video node",
+  "description": "lorem ipsum",
+  "duration": 180
+}
+
+###
+
+GET http://localhost:3333/videos?search=node
+
+###
+
+PUT http://localhost:3333/videos/bc3e5465-ed17-4094-a59c-ce0a3f5880aa
+Content-Type: application/json
+
+{
+  "title": "Video 02",
+  "description": "lorem ipsum",
+  "duration": 180
+}
+
+###
+
+DELETE http://localhost:3333/videos/a6c86884-bc6f-4ac4-9689-8634cb9f631e
